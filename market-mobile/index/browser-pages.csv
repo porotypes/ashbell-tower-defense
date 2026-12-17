@@ -1,0 +1,14 @@
+page_id,listing_url,observed_entries,error
+P01,https://www.kongregate.com/en/tower-defense-games,50,
+P02,https://www.kongregate.com/en/tower-defense-games?page=2,50,
+P03,https://www.kongregate.com/en/tower-defense-games?page=3,50,
+P04,https://www.kongregate.com/en/tower-defense-games?page=4,50,
+P05,https://www.kongregate.com/en/tower-defense-games?page=5,50,
+P06,https://www.kongregate.com/en/tower-defense-games?page=6,50,
+P07,https://www.kongregate.com/en/tower-defense-games?page=7,50,
+P08,https://www.kongregate.com/en/tower-defense-games?page=8,25,
+P09,https://itch.io/games/html5/tag-tower-defense,36,
+P10,https://itch.io/games/top-rated/html5/tag-tower-defense,0,HTTP Error 403: Forbidden
+P11,https://itch.io/games/newest/html5/tag-tower-defense,0,HTTP Error 403: Forbidden
+P12,https://itch.io/games/top-sellers/html5/tag-tower-defense,0,HTTP Error 403: Forbidden
+P13,https://itch.io/games/new-and-popular/html5/tag-tower-defense,0,HTTP Error 403: Forbidden

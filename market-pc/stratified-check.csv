@@ -1,0 +1,31 @@
+编号,item_key,标题,归类,官方机制证据,设计取舍或排除依据,来源
+SA01,App_1044110,Reforged TD - Tower Defense,布防,波次布塔配战利品和技能树，可合作。,有长期规划空间；局外差异会污染地形比较。,https://store.steampowered.com/app/1044110/
+SA02,App_4851100,Grid Gear TD,布防,按武器占格拼装同一座炮塔。,形状体现取舍；配件界面可能盖过地图。,https://store.steampowered.com/app/4851100/
+SA03,App_2948460,The Echoes of Mars,布防,在火星基地布置升级塔。,目标简单清楚；若升级不改职责，地点变化很快耗尽。,https://store.steampowered.com/app/2948460/
+SA04,App_1531250,Defend the Rook,复合,战术棋盘、英雄、法术和布塔抗波。,多个补救渠道；需明确一轮内的行动先后。,https://store.steampowered.com/app/1531250/
+SA05,App_5195190,Lairs & Lordships,反向,先按波预算出兵攻城，夺地后再固守。,能理解两边盲点；攻防换位须重新标示目标。,https://store.steampowered.com/app/5195190/
+SA06,App_1584820,The Hero We Need,布防,符文决定单塔投射物和效果，可快速试战。,适合实验；投射物与作用范围要能预读。,https://store.steampowered.com/app/1584820/
+SA07,App_5297890,Escape From Chronos,布防,在路边布置神祇，选择专精和主动技能。,角色有身份感；多路同时亮主动键会拥挤。,https://store.steampowered.com/app/5297890/
+SA08,App_3041890,Infernal Bloodrush,旁系,第一人称施火法守关门。,法术反馈直接；不能据此假定存在自主布塔。,https://store.steampowered.com/app/3041890/
+SA09,App_5318000,Rally: Village Defense,复合,在有限背包空间放置、升级村民防守。,单位尺寸体现机会成本；背包方位不一定对应道路。,https://store.steampowered.com/app/5318000/
+SA10,App_1708750,Magic Stone Guardians,布防,守护者不能直接攻击，以魔石组合召唤护卫守晶体。,强迫关注站位；复杂组合若不可逆，试错昂贵。,https://store.steampowered.com/app/1708750/
+SB01,App_2369740,Einheriar,布防,积攒金币改进战士和武器，职业对装备有不同适性。,同职业变化丰富；负适性必须在投入前提示。,https://store.steampowered.com/app/2369740/
+SB02,App_4301300,Incrempire,旁系,移动光标击敌赚钱，技能树保留成长。,操作因果明确；依赖击杀回报会放大弱势。,https://store.steampowered.com/app/4301300/
+SB03,App_1386320,Table Top Turrets,布防,购买放置炮塔，难度同时改变波次和敌人血量。,适合重复挑战；难度和单局耗时捆绑。,https://store.steampowered.com/app/1386320/
+SB04,App_1956040,Kingdom Eighties,复合,社区成员修筑防御并经营，夜里保卫故乡。,同样的防守可以换时代语境；保留升级功能认知尤其重要。,https://store.steampowered.com/app/1956040/
+SB05,App_1029160,Sunset Planet,布防,多种塔协同保护传送点、拖慢进攻。,目的地简单可辨；若完全靠减速，需检验过度叠加。,https://store.steampowered.com/app/1029160/
+SB06,App_4869960,Princess Vs Zombies: Mermaid Curse,布防,召唤童话守卫代替普通塔，雾会遮蔽来袭者。,角色与世界观衔接；不可见威胁会影响归因。,https://store.steampowered.com/app/4869960/
+SB07,App_826450,Paws 'n Claws VR,复合,VR 守家可亲自操炮，也可让塔自行工作。,主动与自动互补；须分辨哪些地点正在被接管。,https://store.steampowered.com/app/826450/
+SB08,App_622700,War Heroes: Invasion,复合,建设工事、组织军队，阻止主基地沦陷。,支援空间多；初次解锁不宜同时加太多指令。,https://store.steampowered.com/app/622700/
+SB09,App_520660,Wrack: Exoverse,复合,用塔基构建迷宫，在上方放炮塔并自行射击。,空间解法多；瞄准与总览存在注意力冲突。,https://store.steampowered.com/app/520660/
+SB10,App_4728590,Sentry,复合,白天探索地牢，夜间设陷阱守城。,两段行为有因果；白天表现可能过分锁定夜间难度。,https://store.steampowered.com/app/4728590/
+SC01,App_5394770,Save Your Body!,复合,器官周围布置防守细胞，自动迎敌，波间再下指令。,守卫与目标具有题材因果；陌生单位名需要轮廓辅助。,https://store.steampowered.com/app/5394770/
+SC02,App_2296870,Crimson Connect Origin,复合,英雄微操与防御建筑、塔共同对抗据点袭击。,两种路径可互补；要确认不操作英雄也能进行有效部署。,https://store.steampowered.com/app/2296870/
+SC03,App_4461420,Kings Archer VR,旁系,VR 直接弯弓守桥与门，击杀后升级箭种。,关隘易读；不能根据守关目标推定具备策略塔位。,https://store.steampowered.com/app/4461420/
+SC04,App_982380,Gods and Kings,旁系,有守城与海防等战役，包含物理碰撞、剧情触发。,战场题材丰富；守城只是其中一个类型，不能推断核心为布塔。,https://store.steampowered.com/app/982380/
+SC05,App_3463180,Archaeology - Frozen Space,证据不足,商店说明为控制镜头挖掘隐藏物品。,直接反例：搜索命中不保证具有防守机制。,https://store.steampowered.com/app/3463180/
+SC06,App_3703180,挂机三国-无限升级,证据不足,官方介绍强调卡牌养成、自走棋与竞技。,仅有摆放与兵种克制不足以认定为塔防。,https://store.steampowered.com/app/3703180/
+SC07,App_2114330,Honeymancer,旁系,种植并用蜂蜜魔法抵御波次威胁，保护树木。,生产的因果明确；需注意补给耗尽后的失败螺旋。,https://store.steampowered.com/app/2114330/
+SC08,App_251570,7 Days to Die,复合,生存建造中可使用陷阱、供电和自动炮塔。,供能有实际用途；完整生存系统不宜直接当作纯塔防基准。,https://store.steampowered.com/app/251570/
+SC09,App_4650570,Wake the Beacon,旁系,反弹射击、清除几何敌群、强化信标。,短回路容易理解；说明没有证明多塔部署。,https://store.steampowered.com/app/4650570/
+SC10,App_3208780,Exo Wanderers,旁系,驾驶载具守基地、拾取升级，受损时可能降级。,场上应变明确；失误扣减输出会放大后续压力。,https://store.steampowered.com/app/3208780/

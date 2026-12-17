@@ -1,0 +1,357 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1840" viewBox="0 0 1120 1840" role="img" aria-labelledby="title desc"><title id="title">灰烬钟谣 · 留白 · 关卡动线</title><desc id="desc">三幅 24×20 格战术示意图。地面实线、空中虚线；地块数字与关卡书相同。</desc>
+<rect width="1120" height="1840" fill="#0c1a22"/>
+<defs><pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M0 23V0H23" stroke="#29414a" stroke-width="1.2" fill="none"/></pattern></defs>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,PingFang SC,sans-serif">
+<text x="55" y="58" fill="#eabc75" text-anchor="start" font-weight="700" font-size="39">05   /   留白</text>
+<text x="302" y="55" fill="#f4ede0" text-anchor="start" font-weight="400" font-size="24">灰烬钟谣    ·    市钟防线</text>
+<text x="1060" y="56" fill="#90cbbd" text-anchor="end" font-weight="700" font-size="15">ASHBELL   /   CAMPAIGN</text>
+<text x="55" y="104" fill="#f4ede0" text-anchor="start" font-weight="400" font-size="19">● 入口    ━ 地面    ┄ 空中    ◆ 篝火    ◎ 核心     ▣ 已联网地块    □ 待中继地块</text>
+<text x="1056" y="104" fill="#90cbbd" text-anchor="end" font-weight="600" font-size="17">每小格 2 m</text>
+<path d="M42 128H1078" stroke="#496069"/><g transform="translate(57 168)">
+<rect width="552" height="460" fill="#112932"/><rect width="552" height="460" fill="url(#grid)" stroke="#597379"/>
+<text x="0" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">0</text>
+<text x="92" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">4</text>
+<text x="184" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">8</text>
+<text x="276" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">12</text>
+<text x="368" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">16</text>
+<text x="460" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">20</text>
+<text x="552" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">24</text>
+<text x="-26" y="5" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">0</text>
+<text x="-26" y="97" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">4</text>
+<text x="-26" y="189" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">8</text>
+<text x="-26" y="281" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">12</text>
+<text x="-26" y="373" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">16</text>
+<text x="-26" y="465" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">20</text>
+<polyline points="552,391 414,391 414,253 184,253 184,184 69,184" stroke="#b49467" stroke-width="11" stroke-dasharray="none" fill="none" stroke-linejoin="round"/>
+<path transform="translate(483.0 391.0) rotate(180)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(414.0 322.0) rotate(270)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(299.0 253.0) rotate(180)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(184.0 218.5) rotate(270)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(126.5 184.0) rotate(180)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<polyline points="552,69 299,69 299,253 184,253 184,184 69,184" stroke="#b49467" stroke-width="11" stroke-dasharray="none" fill="none" stroke-linejoin="round"/>
+<path transform="translate(425.5 69.0) rotate(180)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(299.0 161.0) rotate(90)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(241.5 253.0) rotate(180)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(184.0 218.5) rotate(270)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(126.5 184.0) rotate(180)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<polyline points="552,460 69,184" stroke="#112932" stroke-width="7" fill="none"/>
+<polyline points="552,460 69,184" stroke="#92bdeb" stroke-width="4" stroke-dasharray="11 7" fill="none" stroke-linejoin="round"/>
+<circle cx="552" cy="391" r="10.5" fill="#eabc75" stroke="#0c1a22" stroke-width="2"/>
+<text x="552" y="396" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="14">A</text>
+<circle cx="552" cy="69" r="10.5" fill="#eabc75" stroke="#0c1a22" stroke-width="2"/>
+<text x="552" y="74" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="14">B</text>
+<circle cx="552" cy="460" r="10.5" fill="#92bdeb" stroke="#0c1a22" stroke-width="2"/>
+<text x="552" y="465" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="14">F</text>
+<rect x="124" y="217" width="28" height="26" rx="3" stroke="#90cbbd" fill="#90cbbd" stroke-width="1.5"/>
+<text x="138" y="235" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="15">01</text>
+<rect x="124" y="125" width="28" height="26" rx="3" stroke="#90cbbd" fill="#90cbbd" stroke-width="1.5"/>
+<text x="138" y="143" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="15">02</text>
+<rect x="78" y="217" width="28" height="26" rx="3" stroke="#90cbbd" fill="#90cbbd" stroke-width="1.5"/>
+<text x="92" y="235" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="15">03</text>
+<rect x="78" y="125" width="28" height="26" rx="3" stroke="#90cbbd" fill="#90cbbd" stroke-width="1.5"/>
+<text x="92" y="143" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="15">04</text>
+<rect x="170" y="125" width="28" height="26" rx="3" stroke="#90cbbd" fill="#90cbbd" stroke-width="1.5"/>
+<text x="184" y="143" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="15">05</text>
+<rect x="262" y="286" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="276" y="304" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">06</text>
+<rect x="331" y="125" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="345" y="143" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">07</text>
+<rect x="354" y="309" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="368" y="327" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">08</text>
+<rect x="423" y="10" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="437" y="28" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">09</text>
+<rect x="239" y="194" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="253" y="212" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">10</text>
+<rect x="446" y="424" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="460" y="442" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">11</text>
+<rect x="446" y="332" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="460" y="350" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">12</text>
+<rect x="170" y="286" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="184" y="304" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">13</text>
+<rect x="262" y="10" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="276" y="28" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">14</text>
+<rect x="515" y="102" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="529" y="120" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">15</text>
+<rect x="216" y="286" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="230" y="304" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">16</text>
+<path d="M69 80l10 12 -10 12 -10 -12Z" fill="#eabc75" stroke="#ffebc3" stroke-width="2"/>
+<path d="M161 80l10 12 -10 12 -10 -12Z" fill="#eabc75" stroke="#ffebc3" stroke-width="2"/>
+<circle cx="69" cy="184" r="15" fill="#0c1a22" stroke="#ffd78d" stroke-width="4"/><circle cx="69" cy="184" r="6.5" fill="#ffd78d"/>
+</g>
+<text x="659" y="194" fill="#eabc75" text-anchor="start" font-weight="700" font-size="26">L13</text>
+<text x="733" y="194" fill="#f4ede0" text-anchor="start" font-weight="700" font-size="31">织市</text>
+<text x="659" y="234" fill="#90cbbd" text-anchor="start" font-weight="600" font-size="18">09:35水洼倒映</text>
+<text x="659" y="273" fill="#acc2c7" text-anchor="start" font-weight="400" font-size="18">开局 420  /  非末波 +81  /  16 处建造位</text>
+<text x="659" y="324" fill="#eabc75" text-anchor="start" font-weight="700" font-size="19">A</text>
+<text x="690" y="324" fill="#f4ede0" text-anchor="start" font-weight="400" font-size="18">染河</text>
+<text x="827" y="324" fill="#acc2c7" text-anchor="start" font-weight="400" font-size="17">30.0 格</text>
+<text x="1050" y="324" fill="#90cbbd" text-anchor="end" font-weight="500" font-size="16">第 1 波首见</text>
+<text x="659" y="358" fill="#eabc75" text-anchor="start" font-weight="700" font-size="19">B</text>
+<text x="690" y="358" fill="#f4ede0" text-anchor="start" font-weight="400" font-size="18">梭巷</text>
+<text x="827" y="358" fill="#acc2c7" text-anchor="start" font-weight="400" font-size="17">32.0 格</text>
+<text x="1050" y="358" fill="#90cbbd" text-anchor="end" font-weight="500" font-size="16">第 2 波首见</text>
+<text x="659" y="392" fill="#92bdeb" text-anchor="start" font-weight="700" font-size="19">F</text>
+<text x="690" y="392" fill="#f4ede0" text-anchor="start" font-weight="400" font-size="18">棚脊</text>
+<text x="827" y="392" fill="#acc2c7" text-anchor="start" font-weight="400" font-size="17">24.2 格</text>
+<text x="1050" y="392" fill="#90cbbd" text-anchor="end" font-weight="500" font-size="16">第 3 波首见</text>
+<text x="659" y="483" fill="#acc2c7" text-anchor="start" font-weight="600" font-size="17">波次  /  入场单位数</text>
+<rect x="672.27" y="594.70" width="39.80" height="12.30" fill="#90cbbd" rx="2"/>
+<text x="692" y="585" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">4</text>
+<text x="692" y="630" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W1</text>
+<rect x="738.60" y="576.26" width="39.80" height="30.74" fill="#90cbbd" rx="2"/>
+<text x="758" y="566" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">10</text>
+<text x="758" y="630" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W2</text>
+<rect x="804.93" y="563.96" width="39.80" height="43.04" fill="#90cbbd" rx="2"/>
+<text x="825" y="554" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">14</text>
+<text x="825" y="630" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W3</text>
+<rect x="871.27" y="524.00" width="39.80" height="83.00" fill="#90cbbd" rx="2"/>
+<text x="891" y="514" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">27</text>
+<text x="891" y="630" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W4</text>
+<rect x="937.60" y="527.07" width="39.80" height="79.93" fill="#90cbbd" rx="2"/>
+<text x="958" y="517" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">26</text>
+<text x="958" y="630" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W5</text>
+<rect x="1003.93" y="530.15" width="39.80" height="76.85" fill="#90cbbd" rx="2"/>
+<text x="1024" y="520" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">25</text>
+<text x="1024" y="630" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W6</text>
+<path d="M42 681H1078" stroke="#496069"/><g transform="translate(57 721)">
+<rect width="552" height="460" fill="#112932"/><rect width="552" height="460" fill="url(#grid)" stroke="#597379"/>
+<text x="0" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">0</text>
+<text x="92" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">4</text>
+<text x="184" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">8</text>
+<text x="276" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">12</text>
+<text x="368" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">16</text>
+<text x="460" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">20</text>
+<text x="552" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">24</text>
+<text x="-26" y="5" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">0</text>
+<text x="-26" y="97" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">4</text>
+<text x="-26" y="189" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">8</text>
+<text x="-26" y="281" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">12</text>
+<text x="-26" y="373" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">16</text>
+<text x="-26" y="465" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">20</text>
+<polyline points="0,138 184,138 184,230 483,230" stroke="#b49467" stroke-width="11" stroke-dasharray="none" fill="none" stroke-linejoin="round"/>
+<path transform="translate(92.0 138.0) rotate(0)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(184.0 184.0) rotate(90)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(333.5 230.0) rotate(0)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<polyline points="0,391 345,391 345,230 483,230" stroke="#b49467" stroke-width="11" stroke-dasharray="none" fill="none" stroke-linejoin="round"/>
+<path transform="translate(172.5 391.0) rotate(0)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(345.0 310.5) rotate(270)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(414.0 230.0) rotate(0)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<polyline points="92,0 92,138 184,138 184,230 483,230" stroke="#b49467" stroke-width="11" stroke-dasharray="none" fill="none" stroke-linejoin="round"/>
+<path transform="translate(92.0 69.0) rotate(90)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(138.0 138.0) rotate(0)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(184.0 184.0) rotate(90)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(333.5 230.0) rotate(0)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<polyline points="0,460 483,230" stroke="#112932" stroke-width="7" fill="none"/>
+<polyline points="0,460 483,230" stroke="#92bdeb" stroke-width="4" stroke-dasharray="11 7" fill="none" stroke-linejoin="round"/>
+<circle cx="0" cy="138" r="10.5" fill="#eabc75" stroke="#0c1a22" stroke-width="2"/>
+<text x="0" y="143" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="14">A</text>
+<circle cx="0" cy="391" r="10.5" fill="#eabc75" stroke="#0c1a22" stroke-width="2"/>
+<text x="0" y="396" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="14">B</text>
+<circle cx="92" cy="0" r="10.5" fill="#eabc75" stroke="#0c1a22" stroke-width="2"/>
+<text x="92" y="5" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="14">C</text>
+<circle cx="0" cy="460" r="10.5" fill="#92bdeb" stroke="#0c1a22" stroke-width="2"/>
+<text x="0" y="465" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="14">F</text>
+<rect x="400" y="263" width="28" height="26" rx="3" stroke="#90cbbd" fill="#90cbbd" stroke-width="1.5"/>
+<text x="414" y="281" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="15">01</text>
+<rect x="400" y="171" width="28" height="26" rx="3" stroke="#90cbbd" fill="#90cbbd" stroke-width="1.5"/>
+<text x="414" y="189" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="15">02</text>
+<rect x="446" y="263" width="28" height="26" rx="3" stroke="#90cbbd" fill="#90cbbd" stroke-width="1.5"/>
+<text x="460" y="281" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="15">03</text>
+<rect x="446" y="171" width="28" height="26" rx="3" stroke="#90cbbd" fill="#90cbbd" stroke-width="1.5"/>
+<text x="460" y="189" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="15">04</text>
+<rect x="492" y="263" width="28" height="26" rx="3" stroke="#90cbbd" fill="#90cbbd" stroke-width="1.5"/>
+<text x="506" y="281" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="15">05</text>
+<rect x="239" y="171" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="253" y="189" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">06</text>
+<rect x="262" y="332" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="276" y="350" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">07</text>
+<rect x="124" y="79" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="138" y="97" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">08</text>
+<rect x="124" y="194" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="138" y="212" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">09</text>
+<rect x="55" y="332" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="69" y="350" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">10</text>
+<rect x="9" y="79" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="23" y="97" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">11</text>
+<rect x="285" y="263" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="299" y="281" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">12</text>
+<rect x="147" y="424" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="161" y="442" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">13</text>
+<rect x="377" y="401" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="391" y="419" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">14</text>
+<rect x="193" y="263" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="207" y="281" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">15</text>
+<rect x="331" y="171" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="345" y="189" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">16</text>
+<path d="M483 126l10 12 -10 12 -10 -12Z" fill="#eabc75" stroke="#ffebc3" stroke-width="2"/>
+<circle cx="483" cy="230" r="15" fill="#0c1a22" stroke="#ffd78d" stroke-width="4"/><circle cx="483" cy="230" r="6.5" fill="#ffd78d"/>
+</g>
+<text x="659" y="747" fill="#eabc75" text-anchor="start" font-weight="700" font-size="26">L14</text>
+<text x="733" y="747" fill="#f4ede0" text-anchor="start" font-weight="700" font-size="31">行会桥</text>
+<text x="659" y="787" fill="#90cbbd" text-anchor="start" font-weight="600" font-size="18">17:20逆光雾河</text>
+<text x="659" y="826" fill="#acc2c7" text-anchor="start" font-weight="400" font-size="18">开局 440  /  非末波 +84  /  16 处建造位</text>
+<text x="659" y="877" fill="#eabc75" text-anchor="start" font-weight="700" font-size="19">A</text>
+<text x="690" y="877" fill="#f4ede0" text-anchor="start" font-weight="400" font-size="18">桥面</text>
+<text x="827" y="877" fill="#acc2c7" text-anchor="start" font-weight="400" font-size="17">25.0 格</text>
+<text x="1050" y="877" fill="#90cbbd" text-anchor="end" font-weight="500" font-size="16">第 1 波首见</text>
+<text x="659" y="911" fill="#eabc75" text-anchor="start" font-weight="700" font-size="19">B</text>
+<text x="690" y="911" fill="#f4ede0" text-anchor="start" font-weight="400" font-size="18">纤道</text>
+<text x="827" y="911" fill="#acc2c7" text-anchor="start" font-weight="400" font-size="17">28.0 格</text>
+<text x="1050" y="911" fill="#90cbbd" text-anchor="end" font-weight="500" font-size="16">第 2 波首见</text>
+<text x="659" y="945" fill="#eabc75" text-anchor="start" font-weight="700" font-size="19">C</text>
+<text x="690" y="945" fill="#f4ede0" text-anchor="start" font-weight="400" font-size="18">北引桥</text>
+<text x="827" y="945" fill="#acc2c7" text-anchor="start" font-weight="400" font-size="17">27.0 格</text>
+<text x="1050" y="945" fill="#90cbbd" text-anchor="end" font-weight="500" font-size="16">第 3 波首见</text>
+<text x="659" y="979" fill="#92bdeb" text-anchor="start" font-weight="700" font-size="19">F</text>
+<text x="690" y="979" fill="#f4ede0" text-anchor="start" font-weight="400" font-size="18">桥索</text>
+<text x="827" y="979" fill="#acc2c7" text-anchor="start" font-weight="400" font-size="17">23.3 格</text>
+<text x="1050" y="979" fill="#90cbbd" text-anchor="end" font-weight="500" font-size="16">第 3 波首见</text>
+<text x="659" y="1036" fill="#acc2c7" text-anchor="start" font-weight="600" font-size="17">波次  /  入场单位数</text>
+<rect x="670.37" y="1147.42" width="34.11" height="12.58" fill="#90cbbd" rx="2"/>
+<text x="687" y="1137" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">5</text>
+<text x="687" y="1183" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W1</text>
+<rect x="727.23" y="1134.85" width="34.11" height="25.15" fill="#90cbbd" rx="2"/>
+<text x="744" y="1125" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">10</text>
+<text x="744" y="1183" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W2</text>
+<rect x="784.09" y="1119.76" width="34.11" height="40.24" fill="#90cbbd" rx="2"/>
+<text x="801" y="1110" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">16</text>
+<text x="801" y="1183" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W3</text>
+<rect x="840.94" y="1077.00" width="34.11" height="83.00" fill="#90cbbd" rx="2"/>
+<text x="858" y="1067" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">33</text>
+<text x="858" y="1183" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W4</text>
+<rect x="897.80" y="1107.18" width="34.11" height="52.82" fill="#90cbbd" rx="2"/>
+<text x="915" y="1097" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">21</text>
+<text x="915" y="1183" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W5</text>
+<rect x="954.66" y="1082.03" width="34.11" height="77.97" fill="#90cbbd" rx="2"/>
+<text x="972" y="1072" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">31</text>
+<text x="972" y="1183" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W6</text>
+<rect x="1011.51" y="1077.00" width="34.11" height="83.00" fill="#90cbbd" rx="2"/>
+<text x="1029" y="1067" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">33</text>
+<text x="1029" y="1183" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W7</text>
+<path d="M42 1234H1078" stroke="#496069"/><g transform="translate(57 1274)">
+<rect width="552" height="460" fill="#112932"/><rect width="552" height="460" fill="url(#grid)" stroke="#597379"/>
+<text x="0" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">0</text>
+<text x="92" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">4</text>
+<text x="184" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">8</text>
+<text x="276" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">12</text>
+<text x="368" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">16</text>
+<text x="460" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">20</text>
+<text x="552" y="489" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">24</text>
+<text x="-26" y="5" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">0</text>
+<text x="-26" y="97" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">4</text>
+<text x="-26" y="189" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">8</text>
+<text x="-26" y="281" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">12</text>
+<text x="-26" y="373" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">16</text>
+<text x="-26" y="465" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">20</text>
+<polyline points="0,184 230,184 230,92 368,92 368,230 460,230" stroke="#b49467" stroke-width="11" stroke-dasharray="none" fill="none" stroke-linejoin="round"/>
+<path transform="translate(115.0 184.0) rotate(0)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(230.0 138.0) rotate(270)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(299.0 92.0) rotate(0)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(368.0 161.0) rotate(90)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(414.0 230.0) rotate(0)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<polyline points="0,391 161,391 161,299 368,299 368,230 460,230" stroke="#b49467" stroke-width="11" stroke-dasharray="none" fill="none" stroke-linejoin="round"/>
+<path transform="translate(80.5 391.0) rotate(0)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(161.0 345.0) rotate(270)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(264.5 299.0) rotate(0)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(368.0 264.5) rotate(270)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(414.0 230.0) rotate(0)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<polyline points="92,0 92,184 230,184 230,299 368,299 368,230 460,230" stroke="#b49467" stroke-width="11" stroke-dasharray="none" fill="none" stroke-linejoin="round"/>
+<path transform="translate(92.0 92.0) rotate(90)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(161.0 184.0) rotate(0)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(230.0 241.5) rotate(90)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(299.0 299.0) rotate(0)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(368.0 264.5) rotate(270)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<path transform="translate(414.0 230.0) rotate(0)" d="M-4 -5L3 0L-4 5" stroke="#302b23" fill="none" stroke-width="2.8"/>
+<polyline points="0,0 460,230" stroke="#112932" stroke-width="7" fill="none"/>
+<polyline points="0,0 460,230" stroke="#92bdeb" stroke-width="4" stroke-dasharray="11 7" fill="none" stroke-linejoin="round"/>
+<circle cx="0" cy="184" r="10.5" fill="#eabc75" stroke="#0c1a22" stroke-width="2"/>
+<text x="0" y="189" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="14">A</text>
+<circle cx="0" cy="391" r="10.5" fill="#eabc75" stroke="#0c1a22" stroke-width="2"/>
+<text x="0" y="396" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="14">B</text>
+<circle cx="92" cy="0" r="10.5" fill="#eabc75" stroke="#0c1a22" stroke-width="2"/>
+<text x="92" y="5" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="14">C</text>
+<circle cx="0" cy="0" r="10.5" fill="#92bdeb" stroke="#0c1a22" stroke-width="2"/>
+<text x="0" y="5" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="14">F</text>
+<rect x="400" y="148" width="28" height="26" rx="3" stroke="#90cbbd" fill="#90cbbd" stroke-width="1.5"/>
+<text x="414" y="166" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="15">01</text>
+<rect x="400" y="263" width="28" height="26" rx="3" stroke="#90cbbd" fill="#90cbbd" stroke-width="1.5"/>
+<text x="414" y="281" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="15">02</text>
+<rect x="446" y="171" width="28" height="26" rx="3" stroke="#90cbbd" fill="#90cbbd" stroke-width="1.5"/>
+<text x="460" y="189" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="15">03</text>
+<rect x="446" y="263" width="28" height="26" rx="3" stroke="#90cbbd" fill="#90cbbd" stroke-width="1.5"/>
+<text x="460" y="281" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="15">04</text>
+<rect x="492" y="217" width="28" height="26" rx="3" stroke="#90cbbd" fill="#90cbbd" stroke-width="1.5"/>
+<text x="506" y="235" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="15">05</text>
+<rect x="262" y="125" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="276" y="143" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">06</text>
+<rect x="262" y="332" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="276" y="350" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">07</text>
+<rect x="147" y="217" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="161" y="235" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">08</text>
+<rect x="32" y="125" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="46" y="143" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">09</text>
+<rect x="78" y="332" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="92" y="350" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">10</text>
+<rect x="285" y="240" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="299" y="258" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">11</text>
+<rect x="147" y="125" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="161" y="143" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">12</text>
+<rect x="124" y="10" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="138" y="28" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">13</text>
+<rect x="354" y="33" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="368" y="51" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">14</text>
+<rect x="308" y="171" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="322" y="189" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">15</text>
+<rect x="170" y="424" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="184" y="442" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">16</text>
+<path d="M460 310l10 12 -10 12 -10 -12Z" fill="#eabc75" stroke="#ffebc3" stroke-width="2"/>
+<circle cx="460" cy="230" r="15" fill="#0c1a22" stroke="#ffd78d" stroke-width="4"/><circle cx="460" cy="230" r="6.5" fill="#ffd78d"/>
+</g>
+<text x="659" y="1300" fill="#eabc75" text-anchor="start" font-weight="700" font-size="26">L15</text>
+<text x="733" y="1300" fill="#f4ede0" text-anchor="start" font-weight="700" font-size="31">空白宪章</text>
+<text x="659" y="1340" fill="#90cbbd" text-anchor="start" font-weight="600" font-size="18">14:15墨云日食</text>
+<text x="659" y="1379" fill="#acc2c7" text-anchor="start" font-weight="400" font-size="18">开局 460  /  非末波 +87  /  16 处建造位</text>
+<text x="659" y="1430" fill="#eabc75" text-anchor="start" font-weight="700" font-size="19">A</text>
+<text x="690" y="1430" fill="#f4ede0" text-anchor="start" font-weight="400" font-size="18">书记巷</text>
+<text x="827" y="1430" fill="#acc2c7" text-anchor="start" font-weight="400" font-size="17">30.0 格</text>
+<text x="1050" y="1430" fill="#90cbbd" text-anchor="end" font-weight="500" font-size="16">第 1 波首见</text>
+<text x="659" y="1464" fill="#eabc75" text-anchor="start" font-weight="700" font-size="19">B</text>
+<text x="690" y="1464" fill="#f4ede0" text-anchor="start" font-weight="400" font-size="18">前庭</text>
+<text x="827" y="1464" fill="#acc2c7" text-anchor="start" font-weight="400" font-size="17">27.0 格</text>
+<text x="1050" y="1464" fill="#90cbbd" text-anchor="end" font-weight="500" font-size="16">第 1 波首见</text>
+<text x="659" y="1498" fill="#eabc75" text-anchor="start" font-weight="700" font-size="19">C</text>
+<text x="690" y="1498" fill="#f4ede0" text-anchor="start" font-weight="400" font-size="18">侧门</text>
+<text x="827" y="1498" fill="#acc2c7" text-anchor="start" font-weight="400" font-size="17">32.0 格</text>
+<text x="1050" y="1498" fill="#90cbbd" text-anchor="end" font-weight="500" font-size="16">第 3 波首见</text>
+<text x="659" y="1532" fill="#92bdeb" text-anchor="start" font-weight="700" font-size="19">F</text>
+<text x="690" y="1532" fill="#f4ede0" text-anchor="start" font-weight="400" font-size="18">穹顶</text>
+<text x="827" y="1532" fill="#acc2c7" text-anchor="start" font-weight="400" font-size="17">22.4 格</text>
+<text x="1050" y="1532" fill="#90cbbd" text-anchor="end" font-weight="500" font-size="16">第 2 波首见</text>
+<text x="659" y="1589" fill="#acc2c7" text-anchor="start" font-weight="600" font-size="17">波次  /  入场单位数</text>
+<rect x="668.95" y="1691.77" width="29.85" height="21.23" fill="#90cbbd" rx="2"/>
+<text x="684" y="1682" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">11</text>
+<text x="684" y="1736" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W1</text>
+<rect x="718.70" y="1685.98" width="29.85" height="27.02" fill="#90cbbd" rx="2"/>
+<text x="734" y="1676" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">14</text>
+<text x="734" y="1736" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W2</text>
+<rect x="768.45" y="1678.26" width="29.85" height="34.74" fill="#90cbbd" rx="2"/>
+<text x="783" y="1668" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">18</text>
+<text x="783" y="1736" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W3</text>
+<rect x="818.20" y="1664.74" width="29.85" height="48.26" fill="#90cbbd" rx="2"/>
+<text x="833" y="1655" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">25</text>
+<text x="833" y="1736" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W4</text>
+<rect x="867.95" y="1630.00" width="29.85" height="83.00" fill="#90cbbd" rx="2"/>
+<text x="883" y="1620" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">43</text>
+<text x="883" y="1736" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W5</text>
+<rect x="917.70" y="1668.60" width="29.85" height="44.40" fill="#90cbbd" rx="2"/>
+<text x="933" y="1659" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">23</text>
+<text x="933" y="1736" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W6</text>
+<rect x="967.45" y="1641.58" width="29.85" height="71.42" fill="#90cbbd" rx="2"/>
+<text x="982" y="1632" fill="#90cbbd" text-anchor="middle" font-weight="700" font-size="15">37</text>
+<text x="982" y="1736" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W7</text>
+<rect x="1017.20" y="1710.00" width="29.85" height="3.00" fill="#eabc75" rx="2"/>
+<text x="1032" y="1700" fill="#eabc75" text-anchor="middle" font-weight="700" font-size="15">王</text>
+<text x="1032" y="1736" fill="#acc2c7" text-anchor="middle" font-weight="400" font-size="14">W8</text>
+<text x="55" y="1811" fill="#acc2c7" text-anchor="start" font-weight="400" font-size="16">路径交叠处仍沿本队路线行进   /   联网指初始状态   /   波量柱在本关内归一，不代表威胁</text>
+<text x="1056" y="1811" fill="#eabc75" text-anchor="end" font-weight="600" font-size="16">拓扑草图  ·  非游戏画面</text>
+</g></svg>

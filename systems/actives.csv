@@ -1,0 +1,7 @@
+id,name,unlock,cost,windup_t,travel_t,duration_t,cooldown_t,reach,mask,power,effect_id,action
+A01,落火,L01,35,16,0,40,320,1.75,GH,65,FX_A01_FIRE,定点范围打击并显形
+A02,河缚,L04,25,10,0,80,300,2.5,GH,45,FX_A02_FORD,定点范围减速并显形
+A03,重整,L07,30,6,0,0,380,3,F,70,FX_A03_RALLY,定点范围修复建筑与守卫
+A04,净钟,L10,40,8,0,80,500,0,FH,0,FX_A04_PEAL,全图净化与显形
+A05,镜返,L13,30,4,0,120,400,0,F,50,FX_A05_PRISM,单座攻击塔增伤
+A06,破晓,L16,70,24,0,40,800,0,GAH,90,FX_A06_DAWN,全图伤害减速显形
