@@ -5,6 +5,7 @@ import itertools
 import json
 import math
 from pathlib import Path
+from fractions import Fraction
 
 HERE = Path(__file__).resolve().parent
 ap = argparse.ArgumentParser(description=__doc__)
@@ -76,6 +77,41 @@ checkpoints = [cue["E11"] - cue["A04"] + 1, cue["E09"] - cue["A03"],
                cue["E18"] - cue["A03"] + 1, pair - cue["A03"]]
 require(checkpoints == [7, 30, 27, 62], "revisit timing examples")
 print("confirmation ticks: E11/A04 first 7; E09/A03 last 30; E18/A03 27..62 (after hit: 33..62)")
+
+# Independent paper fixture: positions along the actual L12 axis-aligned route,
+# in thousandths of a grid. This is NOT an engine, status or audio test.
+abbot = levels[11]
+boss = abbot["waves"][-1]["groups"][0]
+assert (abbot["id"], boss["enemy"], boss["start"]) == ("L12", "E12", 0)
+speed = next(e["speed"] for e in enemies if e["id"] == boss["enemy"])
+step = Fraction(speed) * 1000 / spec["tickHz"]
+require(step == 21, "recalculate L12 seeded fixture movement")
+path = [[x * 1000, y * 1000] for x, y in abbot["routes"][boss["route"]]["xy"]]
+def abbot_at(travelled):
+    for a, b in zip(path, path[1:]):
+        dx, dy = b[0]-a[0], b[1]-a[1]
+        require((dx == 0) != (dy == 0), "fixture requires axis-aligned nonzero leg")
+        span = abs(dx)+abs(dy)
+        if travelled <= span:
+            return tuple(v + travelled * (d//span) for v, d in zip(a, (dx, dy)))
+        travelled -= span
+    raise ValueError("L12 boundary fixture reached path end")
+
+pad_ids = ("P06", "P08", "P11")
+def abbot_mask(center):
+    return tuple(k for k in pad_ids if sum((v*1000-c)**2 for v, c in
+                 zip(abbot["pads"][k], center)) <= 4000**2)
+
+for tick, old, new, pre, post in (
+    (641, (8000, 9461), (8000, 9482), pad_ids, ("P06",)),
+    (540, (8000, 7340), (8000, 7361), ("P08", "P11"), pad_ids),
+):
+    # Before step 2 at t=tick, exactly tick prior motions have taken place,
+    # including the one at t=0.
+    before, after = abbot_at(tick*step), abbot_at((tick+1)*step)
+    require((before, after) == (old, new), f"L12 movement fixture changed t={tick}")
+    require((abbot_mask(before), abbot_mask(after)) == (pre, post), f"L12 radius fixture t={tick}")
+print("L12 E12: two exact pre/post movement boundary fixtures verified (geometry only)")
 
 minimum = [math.inf]*3
 air_risk, exact, near_count = [], [], 0
