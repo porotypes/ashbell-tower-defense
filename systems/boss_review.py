@@ -6,7 +6,10 @@ from math import dist,ceil
 import sys,json
 
 
-def trial(lv,line,casts=(),bank=0,verbose=False):
+def trial(lv,line,casts=(),bank=0,verbose=False,*,remainder=0,inherited_cd=None,rejected=None):
+    assert 0<=bank<=100 and 0<=remainder<20
+    inherited_cd={} if inherited_cd is None else inherited_cd
+    assert all(sp in A and 0<=dt<=int(A[sp]["cooldown_t"]) for sp,dt in inherited_cd.items())
     number=int(lv['id'][1:]); w=lv['waves'][-1]
     assert len(w['groups'])==1
     g=w['groups'][0]; e=E[g['enemy']]
@@ -37,13 +40,19 @@ def trial(lv,line,casts=(),bank=0,verbose=False):
         assert sp not in last or t-last[sp]>=int(a['cooldown_t'])
         last[sp]=t; magic[t]=(sp,tk); deck.add(sp)
     assert len(deck)<=2
-    damage=defaultdict(int); locks=[]; flow=[]
+    damage=defaultdict(int); locks=[]; flow=[]; cast_ready=dict(inherited_cd)
     def hit(x,defense):
         return max(1,int(x*(100-defense)/100+.5))
     for t,z in enumerate(positions):
         if t in magic:
-            sp,k=magic[t]; a=A[sp]; bank-=int(a['cost']); assert bank>=0,(sp,t,bank)
-            out[t+int(a['windup_t'])].append((0,sp,k))
+            sp,k=magic[t]; a=A[sp]; cost_sp=int(a['cost'])
+            why='cooldown' if t<cast_ready.get(sp,0) else 'balance' if bank<cost_sp else None
+            if why is not None:
+                check(rejected is not None,(sp,t,bank,why))
+                rejected.append((t,sp,why,bank))
+            else:
+                bank-=cost_sp; cast_ready[sp]=t+int(a['cooldown_t'])
+                out[t+int(a['windup_t'])].append((0,sp,k))
         # spell release before enemy hit; A01 targets path point at known impact.
         for _,sp,k in [v for v in out[t] if v[0]==0]:
             if sp=='A01':
@@ -104,7 +113,9 @@ def trial(lv,line,casts=(),bank=0,verbose=False):
             hp-=dealt; damage[k]+=dealt
             if hp<=0: break
         if hp<=0: break
-        if t and t%20==0: bank=min(100,bank+1)
+        if t:
+            increment,remainder=divmod(remainder+1,20)
+            bank=min(100,bank+increment)
     if verbose: print('damage/locks/structure hp after blows',dict(damage),locks,flow)
     return spent,max(hp,0),finish-(t+1) if hp<=0 else 0
 
@@ -150,13 +161,14 @@ def run(src,verbose=False):
     arrows='0204a 0704a 1004 1104a'; mixed='0203a 0704a 1004 1104a'
     bolt='0207 0707 1007 1107'; mirror='0113b 0313a 1213 1313 1413'
     repair=((300,'A03','P07'),(850,'A03','P02'))
-    fire=repair+((1020,'A01',''),)
+    old_fire=repair+((1020,'A01',''),)
+    repair_arc=((400,'A03','P07'),repair[1]); fire=repair_arc+(old_fire[-1],)
     cases=[
         ('09-old-six',old,bolt+' 0107 0507',(),0,(690,0,12)),
         ('09-old-four',old,bolt,(),0,(460,236,0)),
         ('09-new-four',nine,bolt,(),0,(460,0,357)),
-        ('09-old-arc',old,arrows,fire,45,(656,437,0)),
-        ('09-no-fire',nine,arrows,repair,45,(656,22,0)),
+        ('09-old-arc',old,arrows,old_fire,45,(656,437,0)),
+        ('09-no-fire',nine,arrows,repair_arc,45,(656,22,0)),
         ('09-new-arc',nine,arrows,fire,45,(656,0,150)),
         ('09-short',nine,mixed,repair,40,(692,0,96)),
         ('15-no-reach',fifteen,'0213 0413 0713 1013 1113',(),0,(725,284,0)),
@@ -178,6 +190,28 @@ def run(src,verbose=False):
                     check(trial(lv,line,late,bank)[-1]>=20,(ident,ix,delay))
                     checks+=1
     print(f'PASS {len(cases)} isolated boss probes; {checks} delayed-control checks (not campaign runs)')
+    # Held A03/A01 from the immediately preceding wave, not a reset at planning.
+    carry={'A03':380,'A01':320}
+    for label,plan,bank,rem,rules,expected,result_wanted in (
+        ('old-cooldown',old_fire,45,0,carry,[(300,'A03','cooldown',59)],(656,113,0)),
+        ('new-ready',fire,45,0,{},[],(656,0,150)),
+        ('new-full-cooldown',fire,45,0,carry,[],(656,0,150)),
+        ('one-short',fire,44,0,carry,[(1020,'A01','balance',34)],(656,22,0)),
+        ('one-interval-carried',fire,44,1,carry,[],(656,0,150)),
+    ):
+        rejected=[]
+        result=trial(nine,arrows,plan,bank,remainder=rem,inherited_cd=rules,rejected=rejected)
+        print('09-carry',label,result,'rejected',rejected)
+        check(rejected==expected and result==result_wanted,label)
+    for delay in range(1,11):
+        for ix in range(4):
+            late=tuple((t+(delay if ix in (i,3) else 0),sp,pad) for i,(t,sp,pad) in enumerate(fire))
+            check(trial(nine,arrows,late,45,inherited_cd=carry)[-1]>=20,('carry-delay',ix,delay))
+    # W6 may run longer. This bound uses the final spawn, not a W6 combat victory.
+    last_spawn=max(g['start']+g['interval']*(g['count']-1) for g in nine['waves'][5]['groups'])
+    check(last_spawn==480,'09-w6-last-spawn')
+    check(min(100,9+last_spawn//20+12)==45,'09-w6-reserve-bound')
+    print('PASS 5 isolated carry probes; 40 delay checks with worst cooldown bounds; W6 resource floor only')
 if __name__=='__main__':
     run(Path(sys.argv[1]) if len(sys.argv)>1 else HERE.parent/'levels'/'Campaign.json','--trace' in sys.argv[2:])
 
