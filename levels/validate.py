@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Ashbell: validate the editable campaign, rebuild the static level book and six atlases.
-Python 3.9+, no packages. With --render, replace ONLY the seven generated documents.
+Python 3.9+, no packages. With --render, replace ONLY the eight generated documents.
 """
 from pathlib import Path
 from math import dist
+from deployment import ACTIVE, handbook
 from itertools import combinations
 from html import escape
 from hashlib import sha256
@@ -222,6 +223,8 @@ def book(data,tot):
     p()
     p(f'这是可导入的**设计基线**，不是已制作好的游戏。{tot["levels"]} 关，{tot["routes"]} 条有向路线，{tot["pads"]} 个地块，{tot["fires"]} 座固定篝火，{tot["waves"]} 波，{tot["groups"]} 组，{tot["units"]:,} 个基础出场单位。每关两套开局已核对当关可用性、用地、联网、首波基础射界和价格；**不能据此判定已可通关或已平衡**。')
     p()
+    p('**[逐波接敌与换防反例册](Deployment.md)**：每组第一名给甲乙各一处射界证据，另算三关旧塔售回与末阵余额；不作为实战胜利证明。')
+    p()
     p('## 制作与接入')
     p()
     p('- **权威输入**：[Campaign.json](Campaign.json) 与 [建筑](../systems/buildings.csv) / [敌人](../systems/enemies.csv) / [主动](../systems/actives.csv)。[战斗规则](../systems/01-rules.md) 定义伤害、控制、领唱与收入；[故事](../story/01-world.md) 定义对白和道具。编辑输入后运行 [validate.py](validate.py)；不单改导出图或手册。')
@@ -241,8 +244,8 @@ def book(data,tot):
         p(f'{l["id"]} {l["name"]} | {B[f"B{i:02d}"]["name"]}／{E[f"E{i:02d}"]["name"]} | {" · ".join(l["routes"])} | {len(W)} | {len(allgroups(l))} | {sum(count(w) for w in W)} | {l["supplies"]} → {l["supplies"]+(len(W)-1)*l["income"]}')
     p()
     p('满血池只计表列基础 HP，不含抗性、治疗、减伤与镜盾，不能用作关卡难度分数。每关按备战、入场与收场顺序读下表。')
-    equipped=['1','1','1','12','12','12','23','12','23','24','34','24','45','25','35','56','46','46']
-    threats={3:'锁向后错开弯前与弯后射点；试双岗精工连射，或让北侧火场连续覆盖。',6:'将两岸火力错开；用上游减速延长射窗，或把粮材留给两端独立的物理射手。',9:'重锤时切换火力接力点；比较穿甲重弩配河缚，与分散炭炉配潮汐祠，不能只押一座塔。',12:'沉默圈随目标逼近；试外侧远弩先攻，或以圣烛标记、近侧物理接手。',15:'封签只影响一座中继；比较重弩加控制与直连镜匠、易伤印记。',18:'半血以下原点另有 +36 tick 复响；比较穿甲重弩配河缚，与圣烛易伤后镜匠集火。'}
+    equipped=ACTIVE
+    threats={3:'锁向后错开弯前与弯后射点；试双岗精工连射，或让北侧火场连续覆盖。',6:'将两岸火力错开；用上游减速延长射窗，或把粮材留给两端独立的物理射手。',9:'开战前完成换防；比较重弩与快弦河弓分段接力，重整在锤击前修仍存活的塔。',12:'沉默圈随目标逼近；试外侧远弩先攻，或以圣烛标记、近侧物理接手。',15:'封签只影响一座中继；比较有仓配重弩与撤仓后镜匠远眺，脱网远塔须按 75% 伤害计。',18:'首响结算时生命不高于一半才在原点 +36 tick 复响；比较重弩错位与五镜集火配重整。'}
     for i,l in enumerate(levels,1):
         ai=(i-1)//3
         if (i-1)%3==0:
@@ -286,7 +289,7 @@ def book(data,tot):
     p()
     p('## 交接门槛')
     p()
-    p('1. 从仓库根目录执行 `python3 levels/validate.py` 检查关卡、经济、供给、开局和图文同步；数据变更后先加 `--render` 重新导出七个产物，再执行无参数检查。')
+    p('1. 从仓库根目录执行 `python3 levels/validate.py` 检查关卡、经济、供给、开局和图文同步；数据变更后先加 `--render` 重新导出八个产物，再执行无参数检查。')
     p('2. 先灰盒 L01、L03、L11、L18，用两套开局分别录制预览→建造→全部波次→重试→通关。每次保留建塔序、每次命中、最早漏怪、仓库失能、结算与可选目标记录；不能只跑最高预算。')
     p('3. 优先压测 L09、L15、L18 的单首领漏怪和 L17 的纯空中首波。若只有一条高操作通路，依次检查射界、关键预警提前量、波组密度和经济，不先强行加强单塔。')
     p('4. 每关做无声、减闪、最低画质、失焦、暂停和上一波退出重载；全关至少两种独立实战解法，至少一条不依赖领唱回息。灰盒之前不要把本表写成通关报告。')
@@ -297,7 +300,7 @@ def main():
     args=parser.parse_args()
     data=json.loads(SOURCE.read_text(encoding='utf-8'))
     totals=audit(data)
-    exports={'README.md':book(data,totals)}
+    exports={'README.md':book(data,totals), 'Deployment.md':handbook(data['levels'],B,E,A,network,require)}
     for i in range(6):
         exports[f'Act{i+1:02d}.svg']=atlas(data['levels'][i*3:i*3+3],i)
     for name,expected in exports.items():

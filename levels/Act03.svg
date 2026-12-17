@@ -261,8 +261,8 @@
 <text x="184" y="51" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">09</text>
 <rect x="515" y="56" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
 <text x="529" y="74" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">10</text>
-<rect x="354" y="355" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
-<text x="368" y="373" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">11</text>
+<rect x="492" y="102" width="28" height="26" rx="3" stroke="#acc2c7" fill="#0c1a22" stroke-width="1.5"/>
+<text x="506" y="120" fill="#f4ede0" text-anchor="middle" font-weight="700" font-size="15">11</text>
 <rect x="55" y="309" width="28" height="26" rx="3" stroke="#90cbbd" fill="#90cbbd" stroke-width="1.5"/>
 <text x="69" y="327" fill="#0c1a22" text-anchor="middle" font-weight="700" font-size="15">12</text>
 <path d="M230 264l10 12 -10 12 -10 -12Z" fill="#eabc75" stroke="#ffebc3" stroke-width="2"/>

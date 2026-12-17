@@ -4,7 +4,7 @@
 
 中世纪欧洲风格的单机魔法塔防。玩家守的不是六张换皮地图，而是虚构的暮榛河谷：几代人把最初的火塘守成村落、堡寨、修院驿路、商贸城镇和城墙都邑。敌人有厚甲、空袭和断供等不同威胁；来路可预判，布防以不强制唯一解为设计目标。美术采用超写实材质与电影光影，攻击靠可辨认的动作、边界与命中反馈，不靠大面积白屏。
 
-**版本：设计基线 v0.1。仅设计、数据和验证器；游戏尚未实现，没有试玩或实机性能结论。**
+**版本：策划复审版 v0.2。仅设计、数据和验证器；游戏尚未实现，没有试玩或实机性能结论。**
 
 | 我想看 | 去这里 |
 |---|---|
@@ -12,12 +12,12 @@
 | PC/主机竞品优缺点、目录普查、抽验与评价反例 | [PC/主机市场](market-pc/README.md) · [逐作比较](market-pc/comparisons.md) |
 | 移动/浏览器塔防和跨时代近邻 | [移动与网页市场](market-mobile/README.md) · [逐作比较](market-mobile/comparisons.md) |
 | 六代人物、故事反转、逐句台词和剧情触发 | [叙事设定](story/01-world.md) · [18 关剧本](story/02-script.md) · [演出接入](story/03-runtime.md) |
-| 逐关路线、建造点、可选目标、分波敌人、六幕地图册 | [关卡导演手册](levels/README.md) · [机器配置](levels/Campaign.json) |
+| 逐关路线、建造点、可选目标、分波敌人、六幕地图册 | [关卡导演手册](levels/README.md) · [部署反例册](levels/Deployment.md) · [机器配置](levels/Campaign.json) |
 | 玩法、供给、守火谱、两槽法术、战斗和存档规则 | [系统规则](systems/01-rules.md) |
 | 每座建筑的选择与分支、敌人/首领、数值和试算 | [建筑](systems/02-buildings.md) · [敌人](systems/03-opposition.md) · [试算与验收](systems/README.md) |
 | 18 关光影、建筑与人物、攻击 FX/音效、降级和预算 | [美术总纲](art/README.md) · [光影](art/lighting.md) · [人物和建筑](art/cast-buildings.md) · [FX 时序](art/effects.md) |
 | Windows 技术方案、阶段里程碑、目标机、交互与验收 | [开发方案](engineering/Development.md) · [UX/验收](engineering/UX-and-QA.md) |
-| 这轮做了什么，哪些还不算通过 | [交付与验收记录](integration/Acceptance.md) |
+| 设计漏洞、修订证据与仍需验证的门槛 | [v0.2 策划复审](integration/Design-Review-v0.2.md) · [生产门槛](engineering/ProductionGates.md) · [v0.1 交付记录](integration/Acceptance.md) |
 
 ## 设计的可执行范围
 
@@ -34,4 +34,6 @@ python3 levels/validate.py
 python3 story/verify_story.py
 python3 systems/guardrail.py levels/Campaign.json --check
 python3 integration/check_design.py
+python3 systems/boss_review.py levels/Campaign.json
+python3 art/check_scenes.py
 ```
