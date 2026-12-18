@@ -17,7 +17,7 @@
 | 逐关路线、建造点、可选目标、分波敌人、六幕地图册 | [关卡导演手册](levels/README.md) · [逐波部署与换防](levels/Deployment.md) · [机器配置](levels/Campaign.json) |
 | 玩法、供给、守火谱、两槽法术、战斗和存档规则 | [系统规则](systems/01-rules.md) |
 | 每座建筑的选择与分支、敌人/首领、数值和试算 | [建筑](systems/02-buildings.md) · [敌人](systems/03-opposition.md) · [试算与验收](systems/README.md) |
-| 18 关光影、建筑与人物、攻击 FX/音效、降级和预算 | [美术总纲](art/README.md) · [光影](art/lighting.md) · [人物和建筑](art/cast-buildings.md) · [FX 时序](art/effects.md) |
+| 18 关光影、建筑与人物、攻击 FX/音效、降级和预算 | [美术总纲](art/README.md) · [光影](art/lighting.md) · [材质规格](art/materials.md) · [人物和建筑](art/cast-buildings.md) · [FX 时序](art/effects.md) · [美术验收](art/qa.md) · [音频](audio/README.md) |
 | 六幕声音、混音、40 个战术事件和音频验收 | [音频制作](audio/README.md) · [40 项战术音频](audio/cues.md) |
 | Windows 技术方案、阶段里程碑、目标机、交互与验收 | [开发方案](engineering/Development.md) · [交互验收](engineering/UX-and-QA.md) |
 
