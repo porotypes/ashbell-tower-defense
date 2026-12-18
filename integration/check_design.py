@@ -3,6 +3,7 @@
 import collections
 import csv
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -41,6 +42,20 @@ if (ROOT / 'art/effects.csv').exists():
     documented_fx = {x['effect_id']: x for x in art_rows}
     check(len(art_rows) == len(documented_fx) == 40, 'art effect IDs duplicate/count')
     check(set(documented_fx) == known_fx | {'FX_ENEMY_MELEE','FX_SYS_LEAD'}, 'art IDs mismatch')
+    audio_file = ROOT / 'audio/cues.md'
+    if audio_file.is_file():
+        audio_fx = collections.Counter(re.findall(
+            r'^\|[ \t]*(FX_[A-Z0-9_]+)[ \t]*\|', audio_file.read_text(encoding='utf-8'), re.MULTILINE
+        ))
+        art_fx = set(documented_fx)
+        missing = sorted(art_fx - audio_fx.keys())
+        extra = sorted(audio_fx.keys() - art_fx)
+        duplicates = sorted(f'{fx} ({count})' for fx, count in audio_fx.items() if count > 1)
+        check(not missing, f'audio FX IDs missing: {", ".join(missing)}')
+        check(not extra, f'audio FX IDs unknown: {", ".join(extra)}')
+        check(not duplicates, f'audio FX IDs duplicated: {", ".join(duplicates)}')
+    else:
+        errors.append('missing audio/cues.md')
     for fx, (source, w, t, d) in fx_by_source.items():
         r = documented_fx.get(fx)
         if r:
